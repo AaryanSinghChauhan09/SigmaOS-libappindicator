@@ -1,0 +1,6 @@
+[component]
+name = "SigmaOS-libappindicator"
+tier = 2
+description = "Sys-tray appindicator library"
+contracts = ['libappindicator', 'sni-protocol', 'tray-menu-bridge']
+upstream_inspirations = ['https://github.com/linuxmint/libappindicator']
