@@ -11,13 +11,13 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~143 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add STATUS.md with status, connections, AI rules, and roadmap (26 minutes ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** docs: add AGENTS.md (3 hours ago)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-libappindicator.git
-- **Unpushed commits:** 2
+- **Unpushed commits:** 0
 - **Registry:** declared in COMPONENTS.toml
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** —
