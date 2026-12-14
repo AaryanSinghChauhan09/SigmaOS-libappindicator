@@ -11,8 +11,8 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~143 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs: add AGENTS.md (2026-12-09)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** chore: add standard SigmaOS files to SigmaOS-libappindicator (2026-12-11)
+- **Working tree:** clean
 
 ## Connection status
 
