@@ -18,3 +18,7 @@ make check   # if defined by Makefile
 - Single `main` branch; feature branches only for work needing tests.
 - Tests follow AAA pattern.
 - Keep `COMPONENT.toml`, `README.md`, `tools-sigmaos.sh` up to date.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-libappindicator-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
