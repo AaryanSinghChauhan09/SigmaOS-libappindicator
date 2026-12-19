@@ -1,6 +1,6 @@
 ---
 name: sigmaos-libappindicator-maintenance
-description: Maintain SigmaOS-libappindicator (system): Sys-tray appindicator library
+description: "Maintain SigmaOS-libappindicator (system): Sys-tray appindicator library"
 ---
 
 # SigmaOS-libappindicator Maintenance & Parity Skill
