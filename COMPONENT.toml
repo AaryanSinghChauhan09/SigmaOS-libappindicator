@@ -10,3 +10,6 @@ status = "consolidated"
 into = "SigmaOS-app-indicator"
 date = "2026-12-08"
 note = "Generic Tool scaffold stub; working appindicator/SNI implementation exists in SigmaOS-app-indicator. Repo archived (reversible)."
+
+[maturity]
+status = "implemented"
