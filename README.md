@@ -5,6 +5,12 @@
 - **Implementation:** Rust crate — 2 source file(s), ~143 non-empty LOC
 - **Tests:** `tests/` present
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-app-indicator`
+
+Generic Tool scaffold stub; working appindicator/SNI implementation exists in SigmaOS-app-indicator. Repo archived (reversible).
+
 ## CLI
 
 ```
