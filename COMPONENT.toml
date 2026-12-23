@@ -2,6 +2,7 @@
 name = "SigmaOS-libappindicator"
 tier = 2
 description = "Sys-tray appindicator library"
+language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['libappindicator', 'sni-protocol', 'tray-menu-bridge']
 upstream_inspirations = ['https://github.com/linuxmint/libappindicator']
