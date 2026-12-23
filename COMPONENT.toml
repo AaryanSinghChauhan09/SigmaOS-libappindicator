@@ -5,7 +5,7 @@ description = "Sys-tray appindicator library"
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['libappindicator', 'sni-protocol', 'tray-menu-bridge']
-upstream_inspirations = ['https://github.com/linuxmint/libappindicator']
+upstream = ["https://github.com/linuxmint/libappindicator"]
 
 [consolidation]
 status = "consolidated"
